@@ -1,0 +1,54 @@
+html{
+    font-family: Arial, sans-serif;
+    background-color: #090909;
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    margin-bottom: 0.3rem;
+}
+.second-container {
+    background-color: #ffffff;
+    color: #090909;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.second-container {
+    margin-bottom: 0.3rem;
+}
+.text-container {
+    background-color: #ffffff;
+    color: #090909;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0,
+0, 0.1);
+    margin-bottom: 20px;
+    margin-bottom: 0.3rem;
+}
+
+.scientist {
+    background-color: #ffffff;
+
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    margin-right: 20px;
+    text-align: center;
+}
+.scientist-image {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+}
+.quotes {
+    background-color: #ffffff;
+    color: #090909;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 0.3rem;
+}
